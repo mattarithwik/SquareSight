@@ -1,0 +1,356 @@
+{
+  "detections": [
+    {
+      "class_name": "black_rook",
+      "fen_char": "r",
+      "confidence": 0.95,
+      "bbox": [
+        12.0,
+        12.0,
+        68.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_knight",
+      "fen_char": "n",
+      "confidence": 0.95,
+      "bbox": [
+        92.0,
+        12.0,
+        148.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_bishop",
+      "fen_char": "b",
+      "confidence": 0.95,
+      "bbox": [
+        172.0,
+        12.0,
+        228.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_queen",
+      "fen_char": "q",
+      "confidence": 0.95,
+      "bbox": [
+        252.0,
+        12.0,
+        308.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_king",
+      "fen_char": "k",
+      "confidence": 0.95,
+      "bbox": [
+        332.0,
+        12.0,
+        388.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_bishop",
+      "fen_char": "b",
+      "confidence": 0.95,
+      "bbox": [
+        412.0,
+        12.0,
+        468.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_knight",
+      "fen_char": "n",
+      "confidence": 0.95,
+      "bbox": [
+        492.0,
+        12.0,
+        548.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_rook",
+      "fen_char": "r",
+      "confidence": 0.95,
+      "bbox": [
+        572.0,
+        12.0,
+        628.0,
+        68.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        12.0,
+        92.0,
+        68.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        92.0,
+        92.0,
+        148.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        172.0,
+        92.0,
+        228.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        252.0,
+        92.0,
+        308.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        332.0,
+        92.0,
+        388.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        412.0,
+        92.0,
+        468.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        492.0,
+        92.0,
+        548.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "black_pawn",
+      "fen_char": "p",
+      "confidence": 0.95,
+      "bbox": [
+        572.0,
+        92.0,
+        628.0,
+        148.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        12.0,
+        492.0,
+        68.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        92.0,
+        492.0,
+        148.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        172.0,
+        492.0,
+        228.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        252.0,
+        492.0,
+        308.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        332.0,
+        492.0,
+        388.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        412.0,
+        492.0,
+        468.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        492.0,
+        492.0,
+        548.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_pawn",
+      "fen_char": "P",
+      "confidence": 0.95,
+      "bbox": [
+        572.0,
+        492.0,
+        628.0,
+        548.0
+      ]
+    },
+    {
+      "class_name": "white_rook",
+      "fen_char": "R",
+      "confidence": 0.95,
+      "bbox": [
+        12.0,
+        572.0,
+        68.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_knight",
+      "fen_char": "N",
+      "confidence": 0.95,
+      "bbox": [
+        92.0,
+        572.0,
+        148.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_bishop",
+      "fen_char": "B",
+      "confidence": 0.95,
+      "bbox": [
+        172.0,
+        572.0,
+        228.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_queen",
+      "fen_char": "Q",
+      "confidence": 0.95,
+      "bbox": [
+        252.0,
+        572.0,
+        308.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_king",
+      "fen_char": "K",
+      "confidence": 0.95,
+      "bbox": [
+        332.0,
+        572.0,
+        388.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_bishop",
+      "fen_char": "B",
+      "confidence": 0.95,
+      "bbox": [
+        412.0,
+        572.0,
+        468.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_knight",
+      "fen_char": "N",
+      "confidence": 0.95,
+      "bbox": [
+        492.0,
+        572.0,
+        548.0,
+        628.0
+      ]
+    },
+    {
+      "class_name": "white_rook",
+      "fen_char": "R",
+      "confidence": 0.95,
+      "bbox": [
+        572.0,
+        572.0,
+        628.0,
+        628.0
+      ]
+    }
+  ]
+}
